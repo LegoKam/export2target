@@ -1,0 +1,12 @@
+{
+  "name": "Export to target",
+  "id": "export-to-target",
+  "description": "Export the EDS Fragment to target",
+  "version": "0.0.1",
+  "rightPanelRails": [
+    {
+      "header": "Export to target",
+      "id": "export-to-target"
+    }
+  ]
+}
